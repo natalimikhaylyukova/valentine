@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    background: #f8c8dc;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    text-align: center;
+    padding: 60px 20px;
+  }
+  h1 {
+    font-size: 28px;
+    color: #333;
+  }
+  button {
+    font-size: 20px;
+    padding: 16px 36px;
+    margin: 20px;
+    border-radius: 12px;
+    border: none;
+  }
+  #yes {
+    background-color: #e63946;
+    color: white;
+  }
+  #no {
+    background-color: white;
+    border: 1px solid #aaa;
+    position: absolute;
+  }
+</style>
+</head>
+
+<body>
+<h1>❤️ Will you be my Valentine? ❤️</h1>
+
+<button id="yes" onclick="yesClick()">YES</button>
+<button id="no" onmouseover="moveNo()">NO</button>
+
+<script>
+function yesClick() {
+  document.body.innerHTML =
+    "<h1>💖 I knew it! I love you 💖</h1>";
+}
+
+function moveNo() {
+  const no = document.getElementById("no");
+  no.style.left = Math.random() * 70 + "%";
+  no.style.top = Math.random() * 70 + "%";
+}
+</script>
+</body>
+</html>
